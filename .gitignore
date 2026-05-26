@@ -1,0 +1,7 @@
+# Ignorar archivos de configuración del usuario
+*.user.gmx
+*.local.gmx
+
+# Ignorar carpetas temporales de compilación
+Configs/
+AssetCache/
